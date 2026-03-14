@@ -53,7 +53,7 @@ class TicketAnalysis(BaseModel):
     ] = Field(description="The specific detected support issue category")
 
     priority: Literal["not_urgent", "urgent"] = Field(description="Priority of the problem")
-    client_mood: Literal["angry_customer", "calm_customer"] = Field(description="Customers mood")
+    client_mood: Literal["angry_customer", "frustrated_customer", "calm_customer"] = Field(description="Customers mood")
     hidden_dissatisfaction: Literal["yes", "no"] = Field(description="Yes if the customer sounds polite but shows indirect signs of dissatisfaction")
     recommended_action: str = Field(description="Best next step")
     draft_reply: str = Field(description="Reply draft for support agent")
