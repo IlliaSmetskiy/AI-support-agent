@@ -1,0 +1,13 @@
+[
+  {
+    "chat_id": 1,
+    "summary": "Customer placed an order that resulted in a possible duplicate charge after the checkout page froze and they resubmitted the order. Only one confirmation email was received (order #45821). Two charges are visible on their Visa card — one completed, one pending — with slightly different amounts, raising concerns about both a double charge and a promo code (SPRING10) not being applied correctly.",
+    "global_intent": "payment",
+    "problem": "payment_double",
+    "priority": "urgent",
+    "client_mood": "angry_customer",
+    "hidden_dissatisfaction": "no",
+    "recommended_action": "Verify in the system whether two orders or two payment attempts exist under order #45821 or the customer's account. Check if promo code SPRING10 was applied. If a duplicate charge is confirmed, initiate a refund for the extra charge immediately. Request the bank screenshot to cross-reference the amounts.",
+    "draft_reply": "Thank you for the details — this is very helpful. I can see you have order #45821 and two charges on your Visa card, with one still pending. I'm going to check our payment records now to confirm whether a duplicate transaction occurred and whether the promo code SPRING10 was correctly applied. Could you please share the screenshot of your bank statement so I can cross-reference the exact amounts? I'll work to resolve this as quickly as possible."
+  }
+]
